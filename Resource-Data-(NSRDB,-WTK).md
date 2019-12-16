@@ -13,18 +13,16 @@ At the heart of reV are high-fidelity resource datasets that enable accurate geo
 * **[Wind Toolkit (gridded data)](http://maps.nrel.gov/wind-prospector/).** 
 The Wind Toolkit is broken apart by spatial extent as each represent an independent modeling effort.
     * CONUS
-        * Temporal range is 2007-2013
+        * Temporal range is 2007-2014
         * 1 hour down to 5-minute temporal resolution (instantaneous)
         * 2x2km spatial resolution
     * Canada
-        * Temporal range is 2013
+        * Temporal range is 2007-2014
         * 1 hour down to 5-minute temporal resolution (instantaneous)
-            * TODO: resolution by year
         * 2x2km spatial resolution
     * Mexico
-        * Temporal range is 2013
+        * Temporal range is 2007-2014
         * 1 hour down to 5-minute temporal resolution (instantaneous)
-            * TODO: resolution by year
         * 2x2km spatial resolution
 * South Africa WRF
    * Coming Soon... 
