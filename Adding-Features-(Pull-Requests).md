@@ -11,10 +11,7 @@ To make a contribution to this repository please follow the following steps:
     * `git push origin --force` **Make sure to force push after rebasing (see [Git Best Practices](https://github.com/NREL/reV/wiki/Git-Best-Practices) for more details)**
 5) Submit a pull request and specify a reviewer
 6) Integrate any necessary changes identified during code review
-7) Once the feature is complete and ready to be merged, update docs
-    * Delete the contents of `source/reV`
-    * Run `sphinx-apidoc -o source/reV ..` from the `docs` folder
-    * `git commit` and `git push` changes to the documentation source code as needed
+7) Once the feature is complete and ready to be merged, update the version number by 0.1
 8) Merge feature branch into the master branch and delete the feature branch
     * Merge pull request using the Github pull request web interface
     * `git branch -d your_feature_branch`
